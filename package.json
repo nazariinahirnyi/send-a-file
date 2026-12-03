@@ -1,0 +1,13 @@
+{
+  "name": "file-transfer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Send a file with a 6-digit code.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
